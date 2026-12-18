@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sukanya Jeldi | Data Analyst Portfolio</title>
-<meta name="description" content="Sukanya Jeldi's professional portfolio showcasing Data Analytics, Python, SQL, Excel and Power BI skills and projects.">
+<meta name="description" content="Sukanya Jeldi's Data Analyst portfolio, projects, skills and experience.">
 
 <style>
 * {
@@ -41,8 +42,9 @@ nav {
 
 nav ul {
     display: flex;
-    gap: 24px;
+    gap: 20px;
     list-style: none;
+    flex-wrap: wrap;
 }
 
 nav a {
@@ -61,7 +63,18 @@ nav a:hover {
     color: white;
     display: flex;
     align-items: center;
+    justify-content: center;
+    gap: 55px;
     padding: 80px 10%;
+}
+
+.profile-photo img {
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #91aaff;
+    box-shadow: 0 5px 25px rgba(0,0,0,.3);
 }
 
 .hero-content {
@@ -76,6 +89,10 @@ nav a:hover {
 
 .hero h1 span {
     color: #91aaff;
+}
+
+.hero h2 {
+    font-size: 25px;
 }
 
 .hero p {
@@ -163,6 +180,16 @@ section {
     font-size: 14px;
 }
 
+.project-tag {
+    display: inline-block;
+    background: #edf1ff;
+    color: #4059c4;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin: 10px 4px 0 0;
+}
+
 .experience {
     background: white;
     border-left: 4px solid #5876e8;
@@ -179,14 +206,12 @@ section {
     font-size: 13px;
 }
 
-.project-tag {
-    display: inline-block;
-    background: #edf1ff;
-    color: #4059c4;
-    padding: 4px 10px;
-    border-radius: 20px;
-    font-size: 12px;
-    margin: 10px 4px 0 0;
+.details-list {
+    padding-left: 22px;
+}
+
+.details-list li {
+    margin: 8px 0;
 }
 
 .contact {
@@ -209,6 +234,26 @@ section {
     text-decoration: none;
 }
 
+.contact a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.contact-links {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.contact-links a {
+    display: inline-block;
+    padding: 10px 18px;
+    border: 1px solid #5876e8;
+    border-radius: 7px;
+}
+
 footer {
     background: #0a1429;
     color: #aeb9ca;
@@ -225,7 +270,6 @@ footer {
 
     nav ul {
         justify-content: center;
-        flex-wrap: wrap;
         gap: 12px;
     }
 
@@ -235,6 +279,14 @@ footer {
 
     .hero {
         padding: 65px 7%;
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .profile-photo img {
+        width: 150px;
+        height: 150px;
     }
 }
 </style>
@@ -250,16 +302,22 @@ footer {
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certificates</a></li>
         <li><a href="#contact">Contact</a></li>
     </ul>
 </nav>
 
+<!-- HOME -->
 <header class="hero" id="home">
+    <div class="profile-photo">
+        <img src="my%20photo.jpeg" alt="Sukanya Jeldi">
+    </div>
+
     <div class="hero-content">
         <div class="tagline">Welcome to my portfolio</div>
 
         <h1>Hello, I'm <span>Sukanya Jeldi</span></h1>
-
         <h2>Aspiring Data Analyst</h2>
 
         <p>
@@ -270,11 +328,11 @@ footer {
         </p>
 
         <a href="#projects" class="btn">Explore My Projects</a>
-        <a href="mailto:sukanyajeldi@gmail.com"
-           class="btn btn-outline">Contact Me</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
     </div>
 </header>
 
+<!-- ABOUT -->
 <section id="about">
     <h2 class="section-title">About Me</h2>
     <p class="section-subtitle">Get to know me</p>
@@ -296,30 +354,39 @@ footer {
         </p>
         <br>
         <p>
-            My career goal is to become a skilled Data Analyst
-            and use data-driven insights to solve business problems.
+            I am interested in Data Analytics and enjoy working
+            with data to identify patterns, understand trends
+            and communicate useful business insights.
+            My career goal is to become a skilled Data Analyst.
         </p>
     </div>
 </section>
 
+<!-- SKILLS -->
 <section id="skills" style="background:#eef2f9;">
     <h2 class="section-title">Technical Skills</h2>
     <p class="section-subtitle">Tools and technologies I work with</p>
 
     <div class="skills-grid">
+
         <div class="skill-card">
             <h3>Python</h3>
-            <p>Data processing, Pandas and NumPy.</p>
+            <p>Python programming, data processing, Pandas and NumPy.</p>
         </div>
 
         <div class="skill-card">
-            <h3>SQL & MySQL</h3>
-            <p>Data retrieval, filtering, grouping and queries.</p>
+            <h3>SQL</h3>
+            <p>Queries, filtering, sorting, grouping and data analysis.</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>MySQL</h3>
+            <p>Database management, tables and data retrieval.</p>
         </div>
 
         <div class="skill-card">
             <h3>Microsoft Excel</h3>
-            <p>Data organization, calculations and reporting.</p>
+            <p>Data cleaning, formulas, Pivot Tables and reporting.</p>
         </div>
 
         <div class="skill-card">
@@ -329,24 +396,34 @@ footer {
 
         <div class="skill-card">
             <h3>Data Analytics</h3>
-            <p>Data cleaning, validation and trend analysis.</p>
+            <p>Data cleaning, validation, trend analysis and insights.</p>
         </div>
 
         <div class="skill-card">
-            <h3>Web Technologies</h3>
-            <p>HTML and CSS fundamentals.</p>
+            <h3>Pandas & NumPy</h3>
+            <p>Data manipulation, processing and numerical analysis.</p>
         </div>
+
+        <div class="skill-card">
+            <h3>HTML & CSS</h3>
+            <p>Web development fundamentals and page design.</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Java</h3>
+            <p>Programming fundamentals and object-oriented concepts.</p>
+        </div>
+
     </div>
 </section>
 
-
+<!-- PROJECTS -->
 <section id="projects">
     <h2 class="section-title">My Projects</h2>
     <p class="section-subtitle">Projects demonstrating my technical knowledge</p>
 
     <div class="projects-grid">
 
-        <!-- Project 1 -->
         <div class="project-card">
             <h3>ChronosMatch – Zero-Copy High-Frequency Trading Engine</h3>
             <p>
@@ -361,18 +438,15 @@ footer {
             <span class="project-tag">Performance Optimization</span>
         </div>
 
-        <!-- Project 2 -->
         <div class="project-card">
             <h3>Hyderabad Live Weather and Air Quality Analytics</h3>
             <p>
-                Built a data analytics project to analyse weather
-                conditions and air pollution levels in Hyderabad.
-                Used Python and APIs to collect weather and air-quality
-                data, cleaned and processed the data, and stored it
-                in MySQL. Applied SQL queries to analyse temperature,
-                humidity, PM2.5 and PM10 levels. Created interactive
-                Power BI dashboards to visualise environmental trends
-                and generate insights.
+                Analyses weather conditions and air pollution levels
+                in Hyderabad. Uses Python and APIs to collect weather
+                and air-quality data, clean and process it, and store
+                it in MySQL. SQL queries analyse temperature, humidity,
+                PM2.5 and PM10 levels. Power BI dashboards visualise
+                environmental trends and insights.
             </p>
             <span class="project-tag">Python</span>
             <span class="project-tag">APIs</span>
@@ -381,44 +455,13 @@ footer {
             <span class="project-tag">Power BI</span>
         </div>
 
-        <!-- Project 3 -->
-        <div class="project-card">
-            <h3>Smart IoT Framework for Multilingual Deepfake Detection</h3>
-            <p>
-                Developed an AI-based framework to detect
-                manipulated multimedia content using CNN,
-                RNN and NLP techniques. Applied BERT-based
-                text analysis for multilingual processing.
-            </p>
-            <span class="project-tag">Python</span>
-            <span class="project-tag">CNN</span>
-            <span class="project-tag">NLP</span>
-            <span class="project-tag">BERT</span>
-        </div>
-
-        <!-- Project 4 -->
-        <div class="project-card">
-            <h3>AI-Based Anomalous Detection on Driving Behavior</h3>
-            <p>
-                Developed a system to identify abnormal
-                driving behavior using machine learning
-                models and analyse driving-related data
-                for potential safety alerts.
-            </p>
-            <span class="project-tag">Python</span>
-            <span class="project-tag">SVM</span>
-            <span class="project-tag">Random Forest</span>
-            <span class="project-tag">CNN</span>
-        </div>
-
-        <!-- Project 5 -->
         <div class="project-card">
             <h3>Superstore Sales Analysis</h3>
             <p>
-                Analysed sales performance using Excel,
-                SQL and Power BI. Focused on total sales,
-                total profit, quantity sold, average discount
-                and category-wise and regional sales trends.
+                Analysed sales performance using Excel, SQL and
+                Power BI. Focused on total sales, total profit,
+                quantity sold, average discount and category-wise
+                and regional sales trends.
             </p>
             <span class="project-tag">Excel</span>
             <span class="project-tag">SQL</span>
@@ -427,3 +470,98 @@ footer {
 
     </div>
 </section>
+
+<!-- EXPERIENCE -->
+<section id="experience" style="background:#eef2f9;">
+    <h2 class="section-title">Experience</h2>
+    <p class="section-subtitle">My professional experience</p>
+
+    <div class="experience">
+        <h3>Data Analyst Intern – MeetMux</h3>
+        <p class="date">June 2026 – August 2026 | Bengaluru, India</p>
+        <br>
+        <ul class="details-list">
+            <li>Worked with placement and analytics datasets.</li>
+            <li>Performed data cleaning, filtering and validation.</li>
+            <li>Used SQL queries for analytical reporting.</li>
+            <li>Analysed user events and funnel drop-off trends.</li>
+            <li>Created interactive Power BI dashboards.</li>
+            <li>Prepared data-quality reports and analytical insights.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+    <h2 class="section-title">Education</h2>
+    <p class="section-subtitle">My academic background</p>
+
+    <div class="about-box">
+        <h3>B.Tech – Computer Science</h3>
+        <p>QIS College of Engineering and Technology</p>
+        <p class="date">2026</p>
+        <br>
+
+        <h3>Intermediate – MPC</h3>
+        <p>Loyola Junior College</p>
+        <p class="date">2022</p>
+        <br>
+
+        <h3>School Education</h3>
+        <p>Z.P.H. School</p>
+        <p class="date">2020</p>
+    </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" style="background:#eef2f9;">
+    <h2 class="section-title">Certifications</h2>
+    <p class="section-subtitle">My learning and certifications</p>
+
+    <div class="about-box">
+        <ul class="details-list">
+            <li>MeetMux – Data Analyst Internship</li>
+            <li>IEEE Workshop – IEEE Society</li>
+            <li>InternPe – UI/UX Internship</li>
+            <li>Intern Certify – Python</li>
+        </ul>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2 class="section-title">Let's Connect</h2>
+    <p>I'm looking for opportunities in Data Analytics and IT.</p>
+
+    <p>
+        <strong>Phone:</strong>
+        <a href="tel:+916306239660">+91 6306239660</a>
+    </p>
+
+    <p>
+        <strong>Email:</strong>
+        <a href="mailto:sukanyajeldi@gmail.com">
+            sukanyajeldi@gmail.com
+        </a>
+    </p>
+
+    <div class="contact-links">
+        <a href="mailto:sukanyajeldi@gmail.com">Email Me</a>
+
+        <a href="https://www.linkedin.com/in/sukanya-jeldi-305163291/"
+           target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+        <a href="https://github.com/sukanyajeldi07"
+           target="_blank" rel="noopener noreferrer">GitHub</a>
+
+        <a href="tel:+916306239660">Call Me</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Sukanya Jeldi | Data Analyst Portfolio</p>
+    <p>Designed with passion for data and technology.</p>
+</footer>
+
+</body>
+</html>
