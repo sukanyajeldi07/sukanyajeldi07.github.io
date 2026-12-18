@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sukanya Jeldi | Data Analyst Portfolio</title>
+<meta name="description" content="Sukanya Jeldi's professional portfolio showcasing Data Analytics, Python, SQL, Excel and Power BI skills and projects.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f7f9fc;
+    color: #182238;
+    line-height: 1.7;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background: #101c35;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #91aaff;
+}
+
+nav ul {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #91aaff;
+}
+
+.hero {
+    min-height: 530px;
+    background: linear-gradient(120deg, #101c35, #263e70);
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 60px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #91aaff;
+}
+
+.hero p {
+    color: #d1d9e8;
+    font-size: 18px;
+    margin: 18px 0 28px;
+}
+
+.tagline {
+    color: #aebfff;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 23px;
+    background: #5876e8;
+    color: white;
+    border-radius: 7px;
+    text-decoration: none;
+    margin: 5px 8px 5px 0;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background: #4059c4;
+}
+
+.btn-outline {
+    border: 1px solid white;
+    background: transparent;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.section-title {
+    font-size: 30px;
+    margin-bottom: 12px;
+    color: #172544;
+}
+
+.section-subtitle {
+    color: #718096;
+    margin-bottom: 32px;
+}
+
+.about-box {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 5px 25px rgba(20,40,80,.06);
+}
+
+.skills-grid, .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+}
+
+.skill-card, .project-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e8edf5;
+    transition: .3s;
+}
+
+.skill-card:hover, .project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(20,40,80,.09);
+}
+
+.skill-card h3, .project-card h3 {
+    margin-bottom: 10px;
+    color: #2948a0;
+}
+
+.skill-card p, .project-card p {
+    color: #68758a;
+    font-size: 14px;
+}
+
+.experience {
+    background: white;
+    border-left: 4px solid #5876e8;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.experience h3 {
+    color: #2948a0;
+}
+
+.date {
+    color: #7c8799;
+    font-size: 13px;
+}
+
+.project-tag {
+    display: inline-block;
+    background: #edf1ff;
+    color: #4059c4;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin: 10px 4px 0 0;
+}
+
+.contact {
+    background: #101c35;
+    color: white;
+    text-align: center;
+}
+
+.contact h2 {
+    color: white;
+}
+
+.contact p {
+    color: #c7d2e5;
+    margin: 12px 0;
+}
+
+.contact a {
+    color: #aebfff;
+    text-decoration: none;
+}
+
+footer {
+    background: #0a1429;
+    color: #aeb9ca;
+    padding: 20px;
+    text-align: center;
+    font-size: 13px;
+}
+
+@media(max-width:750px) {
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+
+    .hero {
+        padding: 65px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">SJ.</div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<header class="hero" id="home">
+    <div class="hero-content">
+        <div class="tagline">Welcome to my portfolio</div>
+
+        <h1>Hello, I'm <span>Sukanya Jeldi</span></h1>
+
+        <h2>Aspiring Data Analyst</h2>
+
+        <p>
+            I am a Computer Science graduate passionate about
+            data analytics, Python, SQL, Excel and Power BI.
+            I enjoy transforming data into meaningful insights
+            and building interactive dashboards.
+        </p>
+
+        <a href="#projects" class="btn">Explore My Projects</a>
+        <a href="mailto:sukanyajeldi@gmail.com"
+           class="btn btn-outline">Contact Me</a>
+    </div>
+</header>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p class="section-subtitle">Get to know me</p>
+
+    <div class="about-box">
+        <p>
+            I am Sukanya Jeldi, a B.Tech Computer Science graduate
+            from QIS College of Engineering and Technology.
+            I have completed a three-month Data Analyst internship
+            at MeetMux, Bengaluru.
+        </p>
+        <br>
+        <p>
+            During my internship, I worked with datasets using
+            Python, SQL, Excel and Power BI. I gained practical
+            experience in data cleaning, data validation,
+            analytical reporting, funnel analysis and dashboard
+            development.
+        </p>
+        <br>
+        <p>
+            My career goal is to become a skilled Data Analyst
+            and use data-driven insights to solve business problems.
+        </p>
+    </div>
+</section>
+
+<section id="skills" style="background:#eef2f9;">
+    <h2 class="section-title">Technical Skills</h2>
+    <p class="section-subtitle">Tools and technologies I work with</p>
+
+    <div class="skills-grid">
+        <div class="skill-card">
+            <h3>Python</h3>
+            <p>Data processing, Pandas and NumPy.</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>SQL & MySQL</h3>
+            <p>Data retrieval, filtering, grouping and queries.</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Microsoft Excel</h3>
+            <p>Data organization, calculations and reporting.</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Power BI</h3>
+            <p>KPI cards, charts, filters and interactive dashboards.</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Data Analytics</h3>
+            <p>Data cleaning, validation and trend analysis.</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Web Technologies</h3>
+            <p>HTML and CSS fundamentals.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <p class="section-subtitle">Projects demonstrating my technical knowledge</p>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <h3>Smart IoT Framework for Multilingual Deepfake Detection</h3>
+            <p>
+                Developed an AI-based framework to detect
+                manipulated multimedia content using CNN,
+                RNN and NLP techniques. Applied BERT-based
+                text analysis for multilingual processing.
+            </p>
+            <span class="project-tag">Python</span>
+            <span class="project-tag">CNN</span>
+            <span class="project-tag">NLP</span>
+            <span class="project-tag">BERT</span>
+        </div>
+
+        <div class="project-card">
+            <h3>AI-Based Anomalous Detection on Driving Behavior</h3>
+            <p>
+                Developed a system to identify abnormal
+                driving behavior using machine learning
+                models and analyze driving-related data
+                for potential safety alerts.
+            </p>
+            <span class="project-tag">Python</span>
+            <span class="project-tag">SVM</span>
+            <span class="project-tag">Random Forest</span>
+            <span class="project-tag">CNN</span>
+        </div>
+
+        <div class="project-card">
+            <h3>Superstore Sales Analysis</h3>
+            <p>
+                Data analytics portfolio project.
+                This project will showcase sales,
+                profit, quantity and discount analysis
+                using Excel, SQL and Power BI.
+            </p>
+            <span class="project-tag">Excel</span>
+            <span class="project-tag">SQL</span>
+            <span class="project-tag">Power BI</span>
+            <p style="margin-top:12px;color:#a86608;">
+                Project in progress
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="experience" style="background:#eef2f9;">
+    <h2 class="section-title">Experience</h2>
+    <p class="section-subtitle">My professional experience</p>
+
+    <div class="experience">
+        <h3>Data Analyst Intern – MeetMux</h3>
+        <p class="date">June 2026 – August 2026 | Bengaluru, India</p>
+        <br>
+        <ul>
+            <li>Worked with placement and analytics datasets.</li>
+            <li>Performed data cleaning, filtering and validation.</li>
+            <li>Used SQL queries for analytical reporting.</li>
+            <li>Analyzed user events and funnel drop-off trends.</li>
+            <li>Created interactive Power BI dashboards.</li>
+            <li>Prepared data-quality reports and analytical insights.</li>
+        </ul>
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="section-title">Education</h2>
+    <p class="section-subtitle">My academic background</p>
+
+    <div class="about-box">
+        <h3>B.Tech – Computer Science</h3>
+        <p>QIS College of Engineering and Technology</p>
+        <p class="date">2026</p>
+        <br>
+
+        <h3>Intermediate – MPC</h3>
+        <p>Loyola Junior College</p>
+        <p class="date">2022</p>
+        <br>
+
+        <h3>School Education</h3>
+        <p>Z.P.H. School</p>
+        <p class="date">2020</p>
+    </div>
+</section>
+
+<section id="certifications" style="background:#eef2f9;">
+    <h2 class="section-title">Certifications</h2>
+    <p class="section-subtitle">My learning and certifications</p>
+
+    <div class="about-box">
+        <ul>
+            <li>MeetMux – Data Analyst Internship</li>
+            <li>IEEE Workshop – IEEE Society</li>
+            <li>InternPe – UI/UX Internship</li>
+            <li>Intern Certify – Python</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Let's Connect</h2>
+    <p>I'm looking for opportunities in Data Analytics and IT.</p>
+    <p>Email: <a href="mailto:sukanyajeldi@gmail.com">
+        sukanyajeldi@gmail.com</a></p>
+    <a href="mailto:sukanyajeldi@gmail.com" class="btn">
+        Send Me an Email
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Sukanya Jeldi | Data Analyst Portfolio</p>
+    <p>Designed with passion for data and technology.</p>
+</footer>
+
+</body>
+</html>
